@@ -96,3 +96,4 @@ python3 usb_mp4_transfer_app.py
 3. 双击 `dist\usb_folder_import_debug\usb_folder_import_debug.exe`，查看控制台报错。
 4. 若仍无明显信息，查看用户目录日志文件：`%USERPROFILE%\usb_folder_import_error.log`。
 # usb_mp4_transfer
+# usb_mp4_transfer
